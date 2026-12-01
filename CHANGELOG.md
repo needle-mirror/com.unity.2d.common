@@ -1,5 +1,6 @@
 # Changelog
 
+## [16.0.2] - 2026-12-01
 ## [16.0.1] - 2026-11-03
 ## [16.0.0] - 2026-09-02
 ### Changed
@@ -66,7 +67,7 @@
 - Atlas sample to use correct filepath when building for Android.
 
 ## [9.0.5] - 2024-05-16
-- ### Fixed
+### Fixed
 - DANB-604 Fix case where Spriteshape vertex array exceeds limit even though it has not reached 64K.
 
 ## [9.0.4] - 2024-02-06
